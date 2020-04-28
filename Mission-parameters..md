@@ -24,11 +24,11 @@
     * rosche;
     * chernarus;
     * livonia;
-    * ets.
+    * etc.
   * **"middle_east" - middle-east maps.**
     * takistan;
     * fallujah;
     * lithium;
-    * ets.
+    * etc.
 ### Unit spawn configuration.
   * More details in the configuration file - `core\unit_spawn_system\configuration.sqf`.
