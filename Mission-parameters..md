@@ -1,7 +1,7 @@
 # RUS (original)
 ## Параметры.
 ### Предустановка карты:
-  * Файл - `core\settings.sqf`.
+  * **Файл -** `core\settings.sqf`.
   * **"european_aggressor" - европейские карты.**
     * rosche;
     * chernarus;
@@ -19,7 +19,7 @@
 # ENG
 ## Parameters.
 ### Map preset:
-  * File - `core\settings.sqf`.
+  * **File -** `core\settings.sqf`.
   * **"european_aggressor" - european maps.**
     * rosche;
     * chernarus;
