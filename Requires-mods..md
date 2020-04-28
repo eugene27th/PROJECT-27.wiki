@@ -10,9 +10,6 @@
 * [RHSGREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
 * [RHSSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843632231)
 * [Project OPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
-* [Specialist Military Arms (SMA) Version 2.7.1](https://steamcommunity.com/sharedfiles/filedetails/?id=699630614)
-* [MLO All-In-One Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=823636749)
-* [Multi-play Uniforms](https://steamcommunity.com/sharedfiles/filedetails/?id=779520435)
 
 ## Requires mods for Takistan, Chernarus (summer,winter) version:
 * [CUP Terrains - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=583496184)
@@ -27,3 +24,9 @@
 
 ## Requires mods for Fallujah version:
 * [Fallujah V1.2](https://steamcommunity.com/sharedfiles/filedetails/?id=633789490)
+
+## Recommended mods:
+* [Specialist Military Arms (SMA) Version 2.7.1](https://steamcommunity.com/sharedfiles/filedetails/?id=699630614)
+* [MLO All-In-One Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=823636749)
+* [Multi-play Uniforms](https://steamcommunity.com/sharedfiles/filedetails/?id=779520435)
+* [Enhanced Movement](https://steamcommunity.com/sharedfiles/filedetails/?id=333310405)
