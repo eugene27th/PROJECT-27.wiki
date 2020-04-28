@@ -6,8 +6,8 @@
 * [ACE RHSUSAF Compat](https://steamcommunity.com/sharedfiles/filedetails/?id=773125288)
 * [ACE RHSGREF Compat](https://steamcommunity.com/sharedfiles/filedetails/?id=884966711)
 * [RHSAFRF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
-* [RHSUSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
-* [RHSGREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
+* [RHSUSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
+* [RHSGREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
 * [RHSSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843632231)
 * [Project OPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
 
