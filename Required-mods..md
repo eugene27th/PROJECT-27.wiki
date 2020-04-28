@@ -1,4 +1,4 @@
-## Requires mods:
+## Required mods:
 * [CBA_A3](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997)
 * [ACE](https://steamcommunity.com/sharedfiles/filedetails/?id=463939057)
 * [ACEX](https://steamcommunity.com/sharedfiles/filedetails/?id=708250744)
@@ -11,18 +11,18 @@
 * [RHSSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843632231)
 * [Project OPFOR](https://steamcommunity.com/sharedfiles/filedetails/?id=735566597)
 
-## Requires mods for Takistan, Chernarus (summer,winter) version:
+## Required mods for Takistan, Chernarus (summer,winter) version:
 * [CUP Terrains - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=583496184)
 * [CUP Terrains - Maps](https://steamcommunity.com/sharedfiles/filedetails/?id=583544987)
 
-## Requires mods for Rosche version:
+## Required mods for Rosche version:
 * [Rosche, Germany](https://steamcommunity.com/sharedfiles/filedetails/?id=1527410521)
 
-## Requires mods for Lythium version:
+## Required mods for Lythium version:
 * [Jbad](https://steamcommunity.com/sharedfiles/filedetails/?id=520618345)
 * [LYTHIUM](https://steamcommunity.com/sharedfiles/filedetails/?id=909547724)
 
-## Requires mods for Fallujah version:
+## Required mods for Fallujah version:
 * [Fallujah V1.2](https://steamcommunity.com/sharedfiles/filedetails/?id=633789490)
 
 ## Recommended mods:
