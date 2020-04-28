@@ -1,5 +1,5 @@
 ### Mission porting to map that are in the "mission_sqm" folder.
-* Rename the desired file from the "missions_sqm" folder to `mission.sqm` and replace the original file.
+* Rename the desired file from the `missions_sqm` folder to "mission.sqm" and replace the original file.
 * Change the "extension" of the mission folder (directory) depending on the selected map.
 * Map extensions that are in "missions_sqm":
   - takistan - .takistan
