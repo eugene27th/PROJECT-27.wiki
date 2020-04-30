@@ -14,7 +14,7 @@
     * fallujah;
     * lithium;
   * и так далее.
-### Конфигурация спавна юнитов. `v.1.3.0.1`
+### Конфигурация спавна юнитов. `v.1.3.0`
 * Подробнее в файле конфигурации - `core\unit_spawn_system\configuration.sqf`.
 ### Чёрный список арсенала. `v.1.3.0.1`
 * **Файл -** `core\settings.sqf`. **Переменная -** `arsenal_black_list` (ARRAY)
@@ -39,7 +39,7 @@
     * fallujah;
     * lithium;
   * etc.
-### Unit spawn configuration. `v.1.3.0.1`
+### Unit spawn configuration. `v.1.3.0`
   * More details in the configuration file - `core\unit_spawn_system\configuration.sqf`.
 ### Arsenal black list. `v.1.3.0.1`
 * **File -** `core\settings.sqf`. **Variable -** `arsenal_black_list` (ARRAY)
