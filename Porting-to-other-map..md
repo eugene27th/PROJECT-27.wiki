@@ -5,7 +5,7 @@
 * (не обязательно. если знаете как.) Измените (или добавьте свою) предустановку конфигурации спавна юнитов в файле `core\unit_spawn_system\configuration.sqf`.
 * Играйте.
 
-# ENG
+# ENG (machine translate)
 ### Porting to other maps.
 * In the editor, arrange objects on the bases.
 * (optional) Change the map preset (_map_preset) depending on the selected map file.
