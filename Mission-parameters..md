@@ -1,7 +1,8 @@
 # RUS (original)
 ## Параметры.
 ### Предустановка карты:
-  * **Файл -** `core\settings.sqf`. **Переменная -** `_map_preset`.
+* **Файл -** `core\settings.sqf`. **Переменная -** `_map_preset` (STRING).
+* В значении переменной указывается название предустановки:
   * **"european_aggressor" - европейские карты.**
     * rosche;
     * chernarus;
@@ -11,15 +12,21 @@
     * takistan;
     * fallujah;
     * lithium;
-    * и так далее.
+  * и так далее.
 ### Конфигурация спавна юнитов.
-  * Подробнее в файле конфигурации - `core\unit_spawn_system\configuration.sqf`.
-
+* Подробнее в файле конфигурации - `core\unit_spawn_system\configuration.sqf`.
+### Чёрный список арсенала.
+* **Файл -** `core\settings.sqf`. **Переменная -** `arsenal_black_list` (ARRAY)
+* В массиве указываются классы вещей, которых не будет в арсенале у всех игроков.
+### HQ UID.
+* **Файл -** `core\settings.sqf`. **Переменная -** `hqUID` (ARRAY)
+* В массиве указываются UID игроков, которым будут доступны ключевые опции миссии вне зависимости от роли.
 
 # ENG
 ## Parameters.
 ### Map preset:
-  * **File -** `core\settings.sqf`. **Variable -** `_map_preset`.
+* **File -** `core\settings.sqf`. **Variable -** `_map_preset`. (STRING)
+* The value of the variable indicates the name of the preset:
   * **"european_aggressor" - european maps.**
     * rosche;
     * chernarus;
@@ -29,6 +36,12 @@
     * takistan;
     * fallujah;
     * lithium;
-    * etc.
+  * etc.
 ### Unit spawn configuration.
   * More details in the configuration file - `core\unit_spawn_system\configuration.sqf`.
+### Arsenal black list.
+* **File -** `core\settings.sqf`. **Variable -** `arsenal_black_list` (ARRAY)
+* The array indicates the classes of things that all players will not have in the arsenal.
+### HQ UID.
+* **File -** `core\settings.sqf`. **Variable -** `hqUID` (ARRAY)
+* The array contains the UIDs of players who will be able to access the key mission options, regardless of role.
