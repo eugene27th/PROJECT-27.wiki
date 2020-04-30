@@ -1,6 +1,7 @@
 # RUS (original)
 ## Параметры.
 ### Предустановка карты: `v.1.3.0`
+* В предустановке указываются юниты, техника и объекты.
 * **Файл -** `core\settings.sqf`. **Переменная -** `_map_preset` (STRING).
 * В значении переменной указывается название предустановки:
   * **"european_aggressor" - европейские карты.**
@@ -22,9 +23,10 @@
 * **Файл -** `core\settings.sqf`. **Переменная -** `hqUID` (ARRAY)
 * В массиве указываются UID игроков, которым будут доступны ключевые опции миссии вне зависимости от роли.
 
-# ENG
+# ENG (machine translate)
 ## Parameters.
 ### Map preset: `v.1.3.0`
+* In the preset, units, equipment and objects are indicated.
 * **File -** `core\settings.sqf`. **Variable -** `_map_preset`. (STRING)
 * The value of the variable indicates the name of the preset:
   * **"european_aggressor" - european maps.**
