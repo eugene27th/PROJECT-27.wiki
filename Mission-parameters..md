@@ -1,8 +1,8 @@
 # RUS (original)
 ## Параметры.
 ### Предустановка карты: `v.1.3.0`
-* В предустановке указываются юниты, техника и объекты.
 * **Файл -** `core\settings.sqf`. **Переменная -** `_map_preset` (STRING).
+* В предустановке указываются юниты, техника и объекты.
 * В значении переменной указывается название предустановки:
   * **"european_aggressor" - европейские карты.**
     * rosche;
@@ -26,8 +26,8 @@
 # ENG (machine translate)
 ## Parameters.
 ### Map preset: `v.1.3.0`
-* In the preset, units, equipment and objects are indicated.
 * **File -** `core\settings.sqf`. **Variable -** `_map_preset`. (STRING)
+* In the preset, units, equipment and objects are indicated.
 * The value of the variable indicates the name of the preset:
   * **"european_aggressor" - european maps.**
     * rosche;
