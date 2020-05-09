@@ -25,6 +25,10 @@
 ## Required mods for Fallujah version:
 * [Fallujah V1.2](https://steamcommunity.com/sharedfiles/filedetails/?id=633789490)
 
+## Required mods for ChernarusRedux version:
+* [CUP Terrains - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=583496184)
+* [Chernarus Redux](https://steamcommunity.com/sharedfiles/filedetails/?id=1128256978)
+
 ## Recommended mods:
 * [Specialist Military Arms (SMA) Version 2.7.1](https://steamcommunity.com/sharedfiles/filedetails/?id=699630614)
 * [MLO All-In-One Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=823636749)
