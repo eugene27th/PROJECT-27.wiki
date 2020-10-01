@@ -22,9 +22,6 @@
 * [Jbad](https://steamcommunity.com/sharedfiles/filedetails/?id=520618345)
 * [LYTHIUM](https://steamcommunity.com/sharedfiles/filedetails/?id=909547724)
 
-## Required mods for Fallujah version:
-* [Fallujah V1.2](https://steamcommunity.com/sharedfiles/filedetails/?id=633789490)
-
 ## Required mods for ChernarusRedux version:
 * [CUP Terrains - Core](https://steamcommunity.com/sharedfiles/filedetails/?id=583496184)
 * [Chernarus Redux](https://steamcommunity.com/sharedfiles/filedetails/?id=1128256978)
