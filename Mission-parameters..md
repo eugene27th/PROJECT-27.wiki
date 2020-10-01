@@ -11,7 +11,7 @@
     * и так далее.
   * **"middle_east" - средне-восточные карты.**
     * takistan;
-    * fallujah;
+    * kunduz;
     * lithium;
   * и так далее.
 ### Конфигурация спавна юнитов. `v.1.3.0`
@@ -36,7 +36,7 @@
     * etc.
   * **"middle_east" - middle-east maps.**
     * takistan;
-    * fallujah;
+    * kunduz;
     * lithium;
   * etc.
 ### Unit spawn configuration. `v.1.3.0`
