@@ -1,19 +1,5 @@
 # RUS (original)
 ## Параметры.
-### Предустановка карты: `v.1.3.0`
-* **Файл -** `core\settings.sqf`. **Переменная -** `_map_preset` (STRING).
-* В предустановке указываются юниты, техника и объекты.
-* В значении переменной указывается название предустановки:
-  * **"european_aggressor" - европейские карты.**
-    * rosche;
-    * chernarus;
-    * livonia;
-    * и так далее.
-  * **"middle_east" - средне-восточные карты.**
-    * takistan;
-    * kunduz;
-    * lithium;
-  * и так далее.
 ### Конфигурация спавна юнитов. `v.1.3.0`
 * Подробнее в файле конфигурации - `core\unit_spawn_system\configuration.sqf`.
 ### Чёрный список арсенала. `v.1.3.0.1`
@@ -25,20 +11,6 @@
 
 # ENG (machine translate)
 ## Parameters.
-### Map preset: `v.1.3.0`
-* **File -** `core\settings.sqf`. **Variable -** `_map_preset`. (STRING)
-* In the preset, units, equipment and objects are indicated.
-* The value of the variable indicates the name of the preset:
-  * **"european_aggressor" - european maps.**
-    * rosche;
-    * chernarus;
-    * livonia;
-    * etc.
-  * **"middle_east" - middle-east maps.**
-    * takistan;
-    * kunduz;
-    * lithium;
-  * etc.
 ### Unit spawn configuration. `v.1.3.0`
   * More details in the configuration file - `core\unit_spawn_system\configuration.sqf`.
 ### Arsenal black list. `v.1.3.0.1`
