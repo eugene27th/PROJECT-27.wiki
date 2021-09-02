@@ -5,7 +5,7 @@
 * [ACE RHSAFRF Compat](https://steamcommunity.com/sharedfiles/filedetails/?id=773131200)
 * [ACE RHSUSAF Compat](https://steamcommunity.com/sharedfiles/filedetails/?id=773125288)
 * [ACE RHSGREF Compat](https://steamcommunity.com/sharedfiles/filedetails/?id=884966711)
-* [ACE RHSGREF Compat](https://steamcommunity.com/sharedfiles/filedetails/?id=2174495332)
+* [ACE RHSSAF Compat](https://steamcommunity.com/sharedfiles/filedetails/?id=2174495332)
 * [RHSAFRF](https://steamcommunity.com/sharedfiles/filedetails/?id=843425103)
 * [RHSUSAF](https://steamcommunity.com/sharedfiles/filedetails/?id=843577117)
 * [RHSGREF](https://steamcommunity.com/sharedfiles/filedetails/?id=843593391)
